@@ -56,9 +56,9 @@
     <g transform="translate(0, 60)">
       <text x="0" y="14" class="lang-name">JavaScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
-      <rect x="184" y="4" width="9" height="12" rx="6" fill="#22c55e" />
+      <rect x="184" y="4" width="10" height="12" rx="6" fill="#22c55e" />
       <text x="610" y="14" class="lang-meta">2.3%</text>
-      <text x="688" y="14" class="lang-bytes">833.1K</text>
+      <text x="688" y="14" class="lang-bytes">839.2K</text>
     </g>
   
     <g transform="translate(0, 90)">
@@ -74,7 +74,7 @@
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="6" height="12" rx="6" fill="#ef4444" />
       <text x="610" y="14" class="lang-meta">0.7%</text>
-      <text x="688" y="14" class="lang-bytes">271.6K</text>
+      <text x="688" y="14" class="lang-bytes">271.7K</text>
     </g>
   
     <g transform="translate(0, 150)">
