@@ -42,7 +42,7 @@
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="371" height="12" rx="6" fill="#8b5cf6" />
       <text x="610" y="14" class="lang-meta">90.0%</text>
-      <text x="688" y="14" class="lang-bytes">32.7M</text>
+      <text x="688" y="14" class="lang-bytes">32.8M</text>
     </g>
   
     <g transform="translate(0, 30)">
@@ -58,7 +58,7 @@
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="10" height="12" rx="6" fill="#22c55e" />
       <text x="610" y="14" class="lang-meta">2.4%</text>
-      <text x="688" y="14" class="lang-bytes">863.3K</text>
+      <text x="688" y="14" class="lang-bytes">876.2K</text>
     </g>
   
     <g transform="translate(0, 90)">
@@ -73,8 +73,8 @@
       <text x="0" y="14" class="lang-name">HTML</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="6" height="12" rx="6" fill="#ef4444" />
-      <text x="610" y="14" class="lang-meta">0.7%</text>
-      <text x="688" y="14" class="lang-bytes">272.6K</text>
+      <text x="610" y="14" class="lang-meta">0.8%</text>
+      <text x="688" y="14" class="lang-bytes">278.2K</text>
     </g>
   
     <g transform="translate(0, 150)">
@@ -87,6 +87,6 @@
   
     </g>
 
-    <text x="28" y="276" class="footer">Scanned 26 public repositories.</text>
+    <text x="28" y="276" class="footer">Scanned 29 public repositories.</text>
   
 </svg>
