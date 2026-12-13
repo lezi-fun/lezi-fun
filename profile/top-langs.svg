@@ -40,8 +40,8 @@
     <g transform="translate(0, 0)">
       <text x="0" y="14" class="lang-name">TypeScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
-      <rect x="184" y="4" width="371" height="12" rx="6" fill="#8b5cf6" />
-      <text x="610" y="14" class="lang-meta">90.0%</text>
+      <rect x="184" y="4" width="370" height="12" rx="6" fill="#8b5cf6" />
+      <text x="610" y="14" class="lang-meta">89.7%</text>
       <text x="688" y="14" class="lang-bytes">32.8M</text>
     </g>
   
@@ -73,20 +73,20 @@
       <text x="0" y="14" class="lang-name">HTML</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="6" height="12" rx="6" fill="#ef4444" />
-      <text x="610" y="14" class="lang-meta">0.8%</text>
-      <text x="688" y="14" class="lang-bytes">278.2K</text>
+      <text x="610" y="14" class="lang-meta">0.9%</text>
+      <text x="688" y="14" class="lang-bytes">330.3K</text>
     </g>
   
     <g transform="translate(0, 150)">
       <text x="0" y="14" class="lang-name">Other</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="9" height="12" rx="6" fill="#3b82f6" />
-      <text x="610" y="14" class="lang-meta">2.1%</text>
-      <text x="688" y="14" class="lang-bytes">780.3K</text>
+      <text x="610" y="14" class="lang-meta">2.3%</text>
+      <text x="688" y="14" class="lang-bytes">840.3K</text>
     </g>
   
     </g>
 
-    <text x="28" y="276" class="footer">Scanned 29 public repositories.</text>
+    <text x="28" y="276" class="footer">Scanned 30 public repositories.</text>
   
 </svg>
