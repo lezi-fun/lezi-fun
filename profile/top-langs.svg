@@ -40,24 +40,24 @@
     <g transform="translate(0, 0)">
       <text x="0" y="14" class="lang-name">TypeScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
-      <rect x="184" y="4" width="351" height="12" rx="6" fill="#8b5cf6" />
-      <text x="610" y="14" class="lang-meta">85.3%</text>
-      <text x="688" y="14" class="lang-bytes">32.8M</text>
+      <rect x="184" y="4" width="339" height="12" rx="6" fill="#8b5cf6" />
+      <text x="610" y="14" class="lang-meta">82.3%</text>
+      <text x="688" y="14" class="lang-bytes">34M</text>
     </g>
   
     <g transform="translate(0, 30)">
-      <text x="0" y="14" class="lang-name">Rust</text>
+      <text x="0" y="14" class="lang-name">JavaScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
-      <rect x="184" y="4" width="13" height="12" rx="6" fill="#06b6d4" />
-      <text x="610" y="14" class="lang-meta">3.1%</text>
-      <text x="688" y="14" class="lang-bytes">1.2M</text>
+      <rect x="184" y="4" width="25" height="12" rx="6" fill="#06b6d4" />
+      <text x="610" y="14" class="lang-meta">6.1%</text>
+      <text x="688" y="14" class="lang-bytes">2.5M</text>
     </g>
   
     <g transform="translate(0, 60)">
-      <text x="0" y="14" class="lang-name">JavaScript</text>
+      <text x="0" y="14" class="lang-name">Rust</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="12" height="12" rx="6" fill="#22c55e" />
-      <text x="610" y="14" class="lang-meta">3.0%</text>
+      <text x="610" y="14" class="lang-meta">2.8%</text>
       <text x="688" y="14" class="lang-bytes">1.2M</text>
     </g>
   
@@ -65,28 +65,28 @@
       <text x="0" y="14" class="lang-name">Vue</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="8" height="12" rx="6" fill="#f59e0b" />
-      <text x="610" y="14" class="lang-meta">2.0%</text>
-      <text x="688" y="14" class="lang-bytes">782.5K</text>
+      <text x="610" y="14" class="lang-meta">1.9%</text>
+      <text x="688" y="14" class="lang-bytes">782.1K</text>
     </g>
   
     <g transform="translate(0, 120)">
       <text x="0" y="14" class="lang-name">Go</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="7" height="12" rx="6" fill="#ef4444" />
-      <text x="610" y="14" class="lang-meta">1.7%</text>
-      <text x="688" y="14" class="lang-bytes">637.6K</text>
+      <text x="610" y="14" class="lang-meta">1.6%</text>
+      <text x="688" y="14" class="lang-bytes">656.4K</text>
     </g>
   
     <g transform="translate(0, 150)">
       <text x="0" y="14" class="lang-name">Other</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
-      <rect x="184" y="4" width="20" height="12" rx="6" fill="#3b82f6" />
-      <text x="610" y="14" class="lang-meta">5.0%</text>
-      <text x="688" y="14" class="lang-bytes">1.9M</text>
+      <rect x="184" y="4" width="21" height="12" rx="6" fill="#3b82f6" />
+      <text x="610" y="14" class="lang-meta">5.2%</text>
+      <text x="688" y="14" class="lang-bytes">2.1M</text>
     </g>
   
     </g>
 
-    <text x="28" y="276" class="footer">Scanned 31 public repositories.</text>
+    <text x="28" y="276" class="footer">Scanned 32 public repositories.</text>
   
 </svg>
