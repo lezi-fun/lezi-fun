@@ -40,16 +40,16 @@
     <g transform="translate(0, 0)">
       <text x="0" y="14" class="lang-name">TypeScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
-      <rect x="184" y="4" width="339" height="12" rx="6" fill="#8b5cf6" />
-      <text x="610" y="14" class="lang-meta">82.2%</text>
-      <text x="688" y="14" class="lang-bytes">34M</text>
+      <rect x="184" y="4" width="338" height="12" rx="6" fill="#8b5cf6" />
+      <text x="610" y="14" class="lang-meta">82.0%</text>
+      <text x="688" y="14" class="lang-bytes">34.1M</text>
     </g>
   
     <g transform="translate(0, 30)">
       <text x="0" y="14" class="lang-name">JavaScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="26" height="12" rx="6" fill="#06b6d4" />
-      <text x="610" y="14" class="lang-meta">6.2%</text>
+      <text x="610" y="14" class="lang-meta">6.3%</text>
       <text x="688" y="14" class="lang-bytes">2.6M</text>
     </g>
   
@@ -73,8 +73,8 @@
       <text x="0" y="14" class="lang-name">Go</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="7" height="12" rx="6" fill="#ef4444" />
-      <text x="610" y="14" class="lang-meta">1.6%</text>
-      <text x="688" y="14" class="lang-bytes">666.6K</text>
+      <text x="610" y="14" class="lang-meta">1.7%</text>
+      <text x="688" y="14" class="lang-bytes">702.8K</text>
     </g>
   
     <g transform="translate(0, 150)">
