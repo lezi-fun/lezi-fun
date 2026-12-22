@@ -41,7 +41,7 @@
       <text x="0" y="14" class="lang-name">TypeScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="337" height="12" rx="6" fill="#8b5cf6" />
-      <text x="610" y="14" class="lang-meta">81.9%</text>
+      <text x="610" y="14" class="lang-meta">81.8%</text>
       <text x="688" y="14" class="lang-bytes">34.1M</text>
     </g>
   
@@ -49,7 +49,7 @@
       <text x="0" y="14" class="lang-name">JavaScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="26" height="12" rx="6" fill="#06b6d4" />
-      <text x="610" y="14" class="lang-meta">6.3%</text>
+      <text x="610" y="14" class="lang-meta">6.4%</text>
       <text x="688" y="14" class="lang-bytes">2.6M</text>
     </g>
   
