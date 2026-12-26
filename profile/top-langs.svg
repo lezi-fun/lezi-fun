@@ -65,8 +65,8 @@
       <text x="0" y="14" class="lang-name">Go</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="8" height="12" rx="6" fill="#f59e0b" />
-      <text x="610" y="14" class="lang-meta">1.9%</text>
-      <text x="688" y="14" class="lang-bytes">786.7K</text>
+      <text x="610" y="14" class="lang-meta">2.0%</text>
+      <text x="688" y="14" class="lang-bytes">793.9K</text>
     </g>
   
     <g transform="translate(0, 120)">
