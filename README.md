@@ -48,7 +48,6 @@ I build things that are fast to use, easy to understand, and actually useful.
 - Web products and developer-facing applications
 - Open-source automation and workflow tooling
 - Practical utilities that save time in day-to-day development
-- Upstream contributions — currently hardening MCP resources API & SSE reliability in [M365-Copilot2API (PR #48)](https://github.com/HEXUXIU/M365-Copilot2API/pull/48)
 
 ### Featured Projects / 项目展示
 
