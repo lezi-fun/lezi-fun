@@ -40,7 +40,7 @@
     <g transform="translate(0, 0)">
       <rect x="0" y="0" width="140" height="54" rx="16" class="tile" />
       <text x="14" y="22" class="tile-label">Current streak</text>
-      <text x="14" y="40" class="tile-value">15 days</text>
+      <text x="14" y="40" class="tile-value">17 days</text>
     </g>
   
       
@@ -54,7 +54,7 @@
     <g transform="translate(300, 0)">
       <rect x="0" y="0" width="140" height="54" rx="16" class="tile" />
       <text x="14" y="22" class="tile-label">Total</text>
-      <text x="14" y="40" class="tile-value">1,202</text>
+      <text x="14" y="40" class="tile-value">1,285</text>
     </g>
   
 
@@ -154,7 +154,7 @@
       
         <rect x="72" y="48" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="72" y="60" width="10" height="10" rx="3" fill="#1ca6b8" />
+        <rect x="72" y="60" width="10" height="10" rx="3" fill="#116d7c" />
       
         <rect x="72" y="72" width="10" height="10" rx="3" fill="#0f3d4a" />
       
@@ -168,7 +168,7 @@
       
         <rect x="84" y="48" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="84" y="60" width="10" height="10" rx="3" fill="#116d7c" />
+        <rect x="84" y="60" width="10" height="10" rx="3" fill="#0f3d4a" />
       
         <rect x="84" y="72" width="10" height="10" rx="3" fill="#0f172a" />
       
@@ -198,7 +198,7 @@
       
         <rect x="108" y="60" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="108" y="72" width="10" height="10" rx="3" fill="#116d7c" />
+        <rect x="108" y="72" width="10" height="10" rx="3" fill="#0f3d4a" />
       
         <rect x="120" y="0" width="10" height="10" rx="3" fill="#0f172a" />
       
@@ -358,7 +358,7 @@
       
         <rect x="252" y="12" width="10" height="10" rx="3" fill="#0f172a" />
       
-        <rect x="252" y="24" width="10" height="10" rx="3" fill="#116d7c" />
+        <rect x="252" y="24" width="10" height="10" rx="3" fill="#0f3d4a" />
       
         <rect x="252" y="36" width="10" height="10" rx="3" fill="#0f172a" />
       
@@ -524,19 +524,19 @@
       
         <rect x="396" y="0" width="10" height="10" rx="3" fill="#116d7c" />
       
-        <rect x="396" y="12" width="10" height="10" rx="3" fill="#5eead4" />
+        <rect x="396" y="12" width="10" height="10" rx="3" fill="#1ca6b8" />
       
         <rect x="396" y="24" width="10" height="10" rx="3" fill="#5eead4" />
       
         <rect x="396" y="36" width="10" height="10" rx="3" fill="#116d7c" />
       
-        <rect x="396" y="48" width="10" height="10" rx="3" fill="#1ca6b8" />
+        <rect x="396" y="48" width="10" height="10" rx="3" fill="#116d7c" />
       
-        <rect x="396" y="60" width="10" height="10" rx="3" fill="#5eead4" />
+        <rect x="396" y="60" width="10" height="10" rx="3" fill="#1ca6b8" />
       
         <rect x="396" y="72" width="10" height="10" rx="3" fill="#0f172a" />
       
-        <rect x="408" y="0" width="10" height="10" rx="3" fill="#116d7c" />
+        <rect x="408" y="0" width="10" height="10" rx="3" fill="#0f3d4a" />
       
         <rect x="408" y="12" width="10" height="10" rx="3" fill="#0f3d4a" />
       
@@ -552,19 +552,19 @@
       
         <rect x="420" y="0" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="420" y="12" width="10" height="10" rx="3" fill="#1ca6b8" />
+        <rect x="420" y="12" width="10" height="10" rx="3" fill="#116d7c" />
       
         <rect x="420" y="24" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="420" y="36" width="10" height="10" rx="3" fill="#1ca6b8" />
+        <rect x="420" y="36" width="10" height="10" rx="3" fill="#116d7c" />
       
         <rect x="420" y="48" width="10" height="10" rx="3" fill="#116d7c" />
       
         <rect x="420" y="60" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="420" y="72" width="10" height="10" rx="3" fill="#116d7c" />
+        <rect x="420" y="72" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="432" y="0" width="10" height="10" rx="3" fill="#5eead4" />
+        <rect x="432" y="0" width="10" height="10" rx="3" fill="#1ca6b8" />
       
         <rect x="432" y="12" width="10" height="10" rx="3" fill="#0f3d4a" />
       
@@ -778,7 +778,7 @@
       
         <rect x="612" y="12" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="612" y="24" width="10" height="10" rx="3" fill="#116d7c" />
+        <rect x="612" y="24" width="10" height="10" rx="3" fill="#0f3d4a" />
       
         <rect x="612" y="36" width="10" height="10" rx="3" fill="#0f3d4a" />
       
@@ -790,13 +790,13 @@
       
         <rect x="624" y="0" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="624" y="12" width="10" height="10" rx="3" fill="#1ca6b8" />
+        <rect x="624" y="12" width="10" height="10" rx="3" fill="#116d7c" />
       
-        <rect x="624" y="24" width="10" height="10" rx="3" fill="#5eead4" />
+        <rect x="624" y="24" width="10" height="10" rx="3" fill="#1ca6b8" />
       
         <rect x="624" y="36" width="10" height="10" rx="3" fill="#0f3d4a" />
       
-        <rect x="624" y="48" width="10" height="10" rx="3" fill="#5eead4" />
+        <rect x="624" y="48" width="10" height="10" rx="3" fill="#1ca6b8" />
       
         <rect x="624" y="60" width="10" height="10" rx="3" fill="#0f3d4a" />
       
