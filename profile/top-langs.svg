@@ -40,25 +40,25 @@
     <g transform="translate(0, 0)">
       <text x="0" y="14" class="lang-name">TypeScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
-      <rect x="184" y="4" width="333" height="12" rx="6" fill="#8b5cf6" />
-      <text x="610" y="14" class="lang-meta">80.9%</text>
+      <rect x="184" y="4" width="332" height="12" rx="6" fill="#8b5cf6" />
+      <text x="610" y="14" class="lang-meta">80.5%</text>
       <text x="688" y="14" class="lang-bytes">34.2M</text>
     </g>
   
     <g transform="translate(0, 30)">
       <text x="0" y="14" class="lang-name">JavaScript</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
-      <rect x="184" y="4" width="27" height="12" rx="6" fill="#06b6d4" />
-      <text x="610" y="14" class="lang-meta">6.6%</text>
-      <text x="688" y="14" class="lang-bytes">2.8M</text>
+      <rect x="184" y="4" width="28" height="12" rx="6" fill="#06b6d4" />
+      <text x="610" y="14" class="lang-meta">6.8%</text>
+      <text x="688" y="14" class="lang-bytes">2.9M</text>
     </g>
   
     <g transform="translate(0, 60)">
       <text x="0" y="14" class="lang-name">Go</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
-      <rect x="184" y="4" width="17" height="12" rx="6" fill="#22c55e" />
-      <text x="610" y="14" class="lang-meta">4.2%</text>
-      <text x="688" y="14" class="lang-bytes">1.8M</text>
+      <rect x="184" y="4" width="18" height="12" rx="6" fill="#22c55e" />
+      <text x="610" y="14" class="lang-meta">4.5%</text>
+      <text x="688" y="14" class="lang-bytes">1.9M</text>
     </g>
   
     <g transform="translate(0, 90)">
@@ -81,7 +81,7 @@
       <text x="0" y="14" class="lang-name">Other</text>
       <rect x="184" y="4" width="412" height="12" rx="6" class="track" />
       <rect x="184" y="4" width="18" height="12" rx="6" fill="#3b82f6" />
-      <text x="610" y="14" class="lang-meta">4.2%</text>
+      <text x="610" y="14" class="lang-meta">4.3%</text>
       <text x="688" y="14" class="lang-bytes">1.8M</text>
     </g>
   
